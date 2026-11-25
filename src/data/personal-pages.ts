@@ -39,22 +39,54 @@ export const oofPageData = {
 
 export const winsPageData = {
   intro:
-    "A recent speaking win on scaling real-time attribution systems with ClickHouse.",
-  featuredTalk: {
-    eyebrow: "ClickHouse Bangalore User Group",
-    title:
-      "25x Cheaper Infrastructure, 8x Cheaper Pricing: Real-Time Attribution With ClickHouse as the Backbone",
-    description:
-      "Real-time attribution systems are analytical workloads: high-volume event ingestion, time-window queries, and heavy aggregations. This session covers how we rebuilt Linkrunner's attribution system from PostgreSQL to ClickHouse, reduced infrastructure cost by roughly 25x, and unlocked pricing around 8x cheaper than competitors.",
-    event:
-      "Agentic AI Meets Real-Time Data: Building the Intelligence Layer of Tomorrow",
-    date: "Saturday, Apr 18, 2026",
-    time: "10:00 AM - 2:00 PM IST",
-    location: "AWFIS Residency Square, Bengaluru",
-    speakers:
-      "Darshil Rathod, Co-founder & CTO @ Linkrunner, and Barun Debnath, Founding Engineer @ Linkrunner",
-    url: "https://www.meetup.com/clickhouse-bangalore-user-group/events/313739871/",
-  },
+    "Recent talks on cutting infrastructure cost with Go, Kafka, ClickHouse, and Kubernetes.",
+  talks: [
+    {
+      eyebrow: "WeAreDevelopers India 2026",
+      title:
+        "From TypeScript to Go: How We Cut Infra Cost 26x Without Rewriting Everything",
+      description:
+        "How we moved the hot paths of a real-time event platform from TypeScript to Go without stopping product work or rewriting everything. Covers the old and new architecture (Go gateway, Kafka, Go consumers, a ClickHouse redesign, Redis to Dragonfly to Kvrocks), the migration playbook (one service at a time, mirrored traffic, parity checks, blue-green), what broke, and where AI agents helped and where they got it wrong.",
+      event: "WeAreDevelopers India 2026 · Stage 2",
+      date: "Wednesday, Nov 25, 2026",
+      time: "2:50 PM IST",
+      location: "Bengaluru",
+      speakers: "Barun Debnath",
+      links: [
+        {
+          label: "Watch on YouTube",
+          href: "https://www.youtube.com/watch?v=ZoybmTuPiJg",
+          external: true,
+        },
+        {
+          label: "View slides",
+          href: "/talk/wearedevelopers/ts-to-go.html",
+          external: false,
+        },
+      ],
+    },
+    {
+      eyebrow: "ClickHouse Bangalore User Group",
+      title:
+        "25x Cheaper Infrastructure, 8x Cheaper Pricing: Real-Time Attribution With ClickHouse as the Backbone",
+      description:
+        "Real-time attribution systems are analytical workloads: high-volume event ingestion, time-window queries, and heavy aggregations. This session covers how we rebuilt Linkrunner's attribution system from PostgreSQL to ClickHouse, reduced infrastructure cost by roughly 25x, and unlocked pricing around 8x cheaper than competitors.",
+      event:
+        "Agentic AI Meets Real-Time Data: Building the Intelligence Layer of Tomorrow",
+      date: "Saturday, Apr 18, 2026",
+      time: "10:00 AM - 2:00 PM IST",
+      location: "AWFIS Residency Square, Bengaluru",
+      speakers:
+        "Darshil Rathod, Co-founder & CTO @ Linkrunner, and Barun Debnath, Founding Engineer @ Linkrunner",
+      links: [
+        {
+          label: "View Meetup event",
+          href: "https://www.meetup.com/clickhouse-bangalore-user-group/events/313739871/",
+          external: true,
+        },
+      ],
+    },
+  ],
 };
 
 export const usesPageData = {

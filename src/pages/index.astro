@@ -320,7 +320,7 @@ const workExperiences: {
                 Speaking
               </p>
               <h2 class="font-semibold text-black dark:text-white">
-                Talk Delivered
+                Talks Delivered
               </h2>
             </div>
             <p
@@ -329,59 +329,55 @@ const workExperiences: {
               {winsPageData.intro}
             </p>
           </div>
-          <div
-            class="rounded-lg border border-black/15 p-4 dark:border-white/20"
-          >
-            <p
-              class="m-0 text-xs tracking-wide text-black/55 uppercase dark:text-white/55"
-            >
-              {winsPageData.featuredTalk.eyebrow}
-            </p>
-            <h3
-              class="m-0 mt-2 text-lg leading-snug font-semibold text-black dark:text-white"
-            >
-              {winsPageData.featuredTalk.title}
-            </h3>
-            <p
-              class="mt-3 text-sm leading-relaxed text-black/75 dark:text-white/75"
-            >
-              {winsPageData.featuredTalk.description}
-            </p>
-            <div
-              class="mt-4 grid gap-3 border-t border-black/10 pt-4 text-sm md:grid-cols-2 dark:border-white/15"
-            >
-              <p class="m-0">
-                <span class="font-semibold text-black dark:text-white"
-                  >Event:</span
-                >
-                {winsPageData.featuredTalk.event}
-              </p>
-              <p class="m-0">
-                <span class="font-semibold text-black dark:text-white"
-                  >When:</span
-                >
-                {winsPageData.featuredTalk.date}, {
-                  winsPageData.featuredTalk.time
-                }
-              </p>
-              <p class="m-0">
-                <span class="font-semibold text-black dark:text-white"
-                  >Where:</span
-                >
-                {winsPageData.featuredTalk.location}
-              </p>
-              <p class="m-0">
-                <span class="font-semibold text-black dark:text-white"
-                  >Speakers:</span
-                >
-                {winsPageData.featuredTalk.speakers}
-              </p>
-            </div>
-            <div class="mt-4">
-              <Link href={winsPageData.featuredTalk.url} external>
-                View Meetup event
-              </Link>
-            </div>
+          <div class="space-y-4">
+            {
+              winsPageData.talks.map((talk) => (
+                <div class="rounded-lg border border-black/15 p-4 dark:border-white/20">
+                  <p class="m-0 text-xs tracking-wide text-black/55 uppercase dark:text-white/55">
+                    {talk.eyebrow}
+                  </p>
+                  <h3 class="m-0 mt-2 text-lg leading-snug font-semibold text-black dark:text-white">
+                    {talk.title}
+                  </h3>
+                  <p class="mt-3 text-sm leading-relaxed text-black/75 dark:text-white/75">
+                    {talk.description}
+                  </p>
+                  <div class="mt-4 grid gap-3 border-t border-black/10 pt-4 text-sm md:grid-cols-2 dark:border-white/15">
+                    <p class="m-0">
+                      <span class="font-semibold text-black dark:text-white">
+                        Event:
+                      </span>{" "}
+                      {talk.event}
+                    </p>
+                    <p class="m-0">
+                      <span class="font-semibold text-black dark:text-white">
+                        When:
+                      </span>{" "}
+                      {talk.date}, {talk.time}
+                    </p>
+                    <p class="m-0">
+                      <span class="font-semibold text-black dark:text-white">
+                        Where:
+                      </span>{" "}
+                      {talk.location}
+                    </p>
+                    <p class="m-0">
+                      <span class="font-semibold text-black dark:text-white">
+                        Speakers:
+                      </span>{" "}
+                      {talk.speakers}
+                    </p>
+                  </div>
+                  <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                    {talk.links.map((link) => (
+                      <Link href={link.href} external={link.external}>
+                        {link.label}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ))
+            }
           </div>
         </section>
 
