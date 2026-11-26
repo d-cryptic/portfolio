@@ -333,6 +333,17 @@ const workExperiences: {
             {
               winsPageData.talks.map((talk) => (
                 <div class="rounded-lg border border-black/15 p-4 dark:border-white/20">
+                  {"photo" in talk && talk.photo ? (
+                    <img
+                      src={talk.photo.src}
+                      alt={talk.photo.alt}
+                      width={talk.photo.width}
+                      height={talk.photo.height}
+                      loading="lazy"
+                      decoding="async"
+                      class="mb-4 aspect-[16/9] w-full rounded-md object-cover object-[50%_65%]"
+                    />
+                  ) : null}
                   <p class="m-0 text-xs tracking-wide text-black/55 uppercase dark:text-white/55">
                     {talk.eyebrow}
                   </p>

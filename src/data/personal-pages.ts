@@ -52,6 +52,12 @@ export const winsPageData = {
       time: "2:50 PM IST",
       location: "Bengaluru",
       speakers: "Barun Debnath",
+      photo: {
+        src: "/images/talks/wearedevelopers-india-2026-stage.jpg",
+        alt: "Barun Debnath standing on stage in front of the WeAreDevelopers Conference India screen",
+        width: 1200,
+        height: 900,
+      },
       links: [
         {
           label: "Watch on YouTube",
